@@ -109,7 +109,7 @@ main{padding-bottom:8px}
 @media (max-width:420px){body{font-size:16px}.rows .price{flex-basis:100%}.rows .price small{display:block;margin:0}.hero-cta .btn{width:100%}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
 
-.fireflies{position:fixed;inset:0;z-index:5;pointer-events:none;overflow:hidden}
+.fireflies{position:fixed;inset:0;z-index:-1;pointer-events:none;overflow:hidden}
 .ff{position:absolute;left:var(--x);top:var(--y);width:var(--s);height:var(--s);background:#FFE680;clip-path:polygon(50% 0,62% 38%,100% 50%,62% 62%,50% 100%,38% 62%,0 50%,38% 38%);filter:drop-shadow(0 0 3px rgba(255,204,21,.8));opacity:.2;animation:glow var(--g) ease-in-out infinite,roam var(--d) ease-in-out infinite;animation-delay:var(--a),var(--a)}
 @keyframes glow{0%,100%{opacity:.1}45%,55%{opacity:.85}}
 @keyframes roam{0%,100%{transform:translate(0,0)}25%{transform:translate(18px,-16px)}50%{transform:translate(-10px,-30px)}75%{transform:translate(-20px,-8px)}}
